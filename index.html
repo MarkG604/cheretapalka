@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💀 Черетапалка</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Верхняя панель -->
+        <header class="header">
+            <div class="balance-box">
+                <div class="balance-label">ЧЕРЕПОВ</div>
+                <div class="balance" id="balance">0</div>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <span>👆</span>
+                    <span id="tapCount">0</span>
+                </div>
+                <div class="stat">
+                    <span>🏆</span>
+                    <span id="rank">Слабак</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Большая кнопка тапа -->
+        <main class="main">
+            <div class="tap-area" id="tapButton">
+                <div class="skull">
+                    <div class="skull-icon">💀</div>
+                    <div class="skull-text">TAP!</div>
+                </div>
+            </div>
+            <div class="tap-hint">Жми на череп для сбора черепов!</div>
+        </main>
+
+        <!-- Нижние кнопки -->
+        <footer class="footer">
+            <button class="action-btn" onclick="showStats()">
+                <span>📊</span> Статы
+            </button>
+            <button class="action-btn" onclick="showTop()">
+                <span>🏆</span> Топ
+            </button>
+            <button class="action-btn" onclick="showShop()">
+                <span>🏪</span> Магазин
+            </button>
+            <button class="action-btn" onclick="shareGame()">
+                <span>👥</span> Поделиться
+            </button>
+        </footer>
+
+        <!-- Модальное окно статистики -->
+        <div class="modal" id="statsModal">
+            <div class="modal-content">
+                <h2>📊 Статистика</h2>
+                <div class="modal-body">
+                    <p>Всего черепов: <span id="totalSkulls">0</span></p>
+                    <p>Всего тапов: <span id="totalTaps">0</span></p>
+                    <p>Черепов за тап: <span id="perTap">1</span></p>
+                    <p>Ранг: <span id="userRank">Слабак</span></p>
+                </div>
+                <button class="close-btn" onclick="closeModal()">✖️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
